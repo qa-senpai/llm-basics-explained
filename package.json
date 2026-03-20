@@ -1,0 +1,20 @@
+{
+  "name": "llm-explained",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "dependencies": {
+    "@ai-sdk/google": "^2.0.17",
+    "ai": "^6.0.116",
+    "js-tiktoken": "^1.0.21",
+    "ollama-ai-provider-v2": "^3.5.0",
+    "zod": "^4.3.6",
+    "dotenv": "^17.3.1"
+  },
+  "devDependencies": {
+    "tsx": "^4.21.0"
+  }
+}
